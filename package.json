@@ -1,0 +1,13 @@
+{
+  "name": "signal-wicks-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Runs the Signal Wicks analysis engine headless and posts approved signals to Telegram",
+  "scripts": {
+    "start": "node bot.js",
+    "once": "node bot.js --once",
+    "dry": "DRY_RUN=1 node bot.js --once"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "playwright": "^1.48.0" }
+}
